@@ -30,7 +30,7 @@ Node.js, MongoDB, Git installed.
 ### Installation
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Kajal-Tiwari-22/healthcare.git
+   git clone https://github.com/Kajal-Tiwari-22/health_mang.git
    cd Prescripto-Hospital_Management_System
 
 ## Install dependencies
